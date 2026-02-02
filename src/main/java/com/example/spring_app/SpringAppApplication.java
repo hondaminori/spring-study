@@ -7,7 +7,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringAppApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringAppApplication.class, args);
+		ShainService shainService = SpringApplication.run(SpringAppApplication.class, args).getBean(ShainService.class);
+		System.out.println(shainService.getName());
 	}
 
 }
